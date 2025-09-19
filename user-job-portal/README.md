@@ -27,12 +27,12 @@ user-job-portal/
     │       └── JobSearchForm.jsx
     │
     ├── pages/            # Page-level components (one for each route)
-    │   ├── LandingPage.jsx  # Your main component from the canvas
+    │   ├── LandingPage.jsx
     │   ├── AboutPage.jsx
     │   ├── ContactPage.jsx
     │   └── JobsPage.jsx
     │
-    ├── services/         # For API calls and other business logic
+    ├── services/         # For API calls and business logic
     │   └── api.js
     │
     ├── App.jsx           # Main component, handles routing between pages
